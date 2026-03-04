@@ -1,0 +1,32 @@
+{
+  "name": "Trades & Home Services",
+  "slug": "website-trades",
+  "description": "A trust-building website for plumbers, electricians, builders, cleaners, and home service providers.",
+  "category": "website",
+  "framework": null,
+  "tags": ["plumber", "electrician", "builder", "painter", "cleaner", "landscaper", "roofer", "hvac", "handyman", "trades", "contractor"],
+  "is_featured": true,
+  "difficulty": "beginner",
+  "estimated_time": "15 minutes with Host Direct",
+  "commander_tools": [],
+  "app_type": "cx",
+  "sections": [
+    { "id": "hero", "name": "Hero Banner", "purpose": "Business name, trade, service area, and strong CTA for quote or call" },
+    { "id": "services", "name": "Services", "purpose": "All services listed with icons in a scannable grid" },
+    { "id": "trust", "name": "Trust Signals", "purpose": "Licences, insurance, experience years, and guarantees as visual badges" },
+    { "id": "gallery", "name": "Work Gallery", "purpose": "Before/after photos and completed project showcase" },
+    { "id": "reviews", "name": "Reviews", "purpose": "Google Reviews rating and customer testimonials" },
+    { "id": "quote", "name": "Quote / Contact Form", "purpose": "Simple quote request form with prominent phone number" },
+    { "id": "service-areas", "name": "Service Areas", "purpose": "Suburbs and regions covered, important for local SEO" }
+  ],
+  "design": {
+    "colorPalette": "Bold — dark blue or green primary, white background, orange or yellow CTAs",
+    "typography": "Inter or Poppins, large headings, bold phone numbers",
+    "mood": "Reliable, professional, local"
+  },
+  "what_you_build": "A trust-building website for plumbers, electricians, builders, and home service providers.",
+  "starter_prompt": "I want to build a trades website using the WaymakerOS Trades blueprint. Use host_blueprint_get with blueprint_id \"website-trades\" to get the full blueprint, then guide me through building it with Host Direct.",
+  "seo_title": "Trades Website Template — Build with AI | WaymakerOS",
+  "seo_description": "Build a professional trades website in minutes with AI. Services, trust signals, reviews, and quote form — perfect for plumbers, electricians, and builders.",
+  "seo_keywords": ["trades website template", "plumber website builder AI", "electrician website template"]
+}
